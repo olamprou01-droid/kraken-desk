@@ -1,6 +1,6 @@
 {
- "ran": "2026-11-29T02:03:13.874Z",
- "ms": 724,
+ "ran": "2026-11-29T02:03:31.552Z",
+ "ms": 1004,
  "liveSrc": "kraken",
  "topic": "ownbook-356ba5c8fc6a5b7454",
  "sigRequired": false,
@@ -30,7 +30,7 @@
     "hull": 58890.86280325363,
     "sma": 71680.55050000004,
     "next": 86118.33832804262,
-    "live": 59226.6,
+    "live": 59233.9,
     "held": false,
     "notional": null,
     "stop": null,
@@ -45,7 +45,7 @@
     "hull": 1628.290911830894,
     "sma": 2103.0577000000003,
     "next": 2514.2657726471057,
-    "live": 1641.7,
+    "live": 1641.92,
     "held": false,
     "notional": null,
     "stop": null,
@@ -65,25 +65,25 @@
  "coins": [
   {
    "sym": "BTC",
-   "live": 59226.6,
+   "live": 59233.9,
    "level": 76094.99,
-   "distPct": 28.481104773868516,
+   "distPct": 28.46527073179379,
    "buyable": false,
    "fail": "regime"
   },
   {
    "sym": "ETH",
-   "live": 1641.7,
+   "live": 1641.92,
    "level": 2243.2,
-   "distPct": 36.63884997258937,
+   "distPct": 36.62054180471641,
    "buyable": false,
    "fail": "regime"
   },
   {
    "sym": "XRP",
-   "live": 0.9385,
+   "live": 0.93849,
    "level": 1.1684,
-   "distPct": 24.49653702717103,
+   "distPct": 24.497863589382952,
    "buyable": false,
    "fail": "regime"
   },
@@ -97,17 +97,17 @@
   },
   {
    "sym": "SOL",
-   "live": 70.49,
+   "live": 70.51,
    "level": 89.88,
-   "distPct": 27.50744786494539,
+   "distPct": 27.471280669408582,
    "buyable": false,
    "fail": "regime"
   },
   {
    "sym": "DOGE",
-   "live": 0.0565119,
+   "live": 0.0565171,
    "level": 0.0716,
-   "distPct": 26.698978445247825,
+   "distPct": 26.687321182438573,
    "buyable": false,
    "fail": "regime"
   },
@@ -121,9 +121,9 @@
   },
   {
    "sym": "LTC",
-   "live": 43.91,
+   "live": 43.93,
    "level": 52.326,
-   "distPct": 19.166476884536564,
+   "distPct": 19.112223992715684,
    "buyable": false,
    "fail": "regime"
   },
@@ -137,9 +137,9 @@
   },
   {
    "sym": "DOT",
-   "live": 0.6379,
+   "live": 0.6378,
    "level": 0.9048,
-   "distPct": 41.840413857971484,
+   "distPct": 41.862652869238005,
    "buyable": false,
    "fail": "regime"
   },
