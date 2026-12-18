@@ -1,6 +1,6 @@
 {
- "ran": "2026-12-18T04:11:56.465Z",
- "ms": 536,
+ "ran": "2026-12-18T04:12:13.530Z",
+ "ms": 864,
  "liveSrc": "kraken",
  "topic": "ownbook-356ba5c8fc6a5b7454",
  "sigRequired": false,
@@ -30,7 +30,7 @@
     "hull": 43281.32507683982,
     "sma": 69123.00235000001,
     "next": 69111.99020100501,
-    "live": 44690.8,
+    "live": 44709.8,
     "held": false,
     "notional": null,
     "stop": null,
@@ -45,7 +45,7 @@
     "hull": 1327.4125214474677,
     "sma": 2043.4412999999995,
     "next": 2043.6394974874368,
-    "live": 1426.5,
+    "live": 1426.65,
     "held": false,
     "notional": null,
     "stop": null,
@@ -65,57 +65,57 @@
  "coins": [
   {
    "sym": "BTC",
-   "live": 44690.8,
+   "live": 44709.8,
    "level": 62140.28,
-   "distPct": 39.04490409659258,
+   "distPct": 38.985815190405674,
    "buyable": false,
    "fail": "regime"
   },
   {
    "sym": "ETH",
-   "live": 1426.5,
+   "live": 1426.65,
    "level": 1753.1,
-   "distPct": 22.895198037153875,
+   "distPct": 22.882276662110534,
    "buyable": false,
    "fail": "regime"
   },
   {
    "sym": "XRP",
-   "live": 0.7647,
+   "live": 0.76478,
    "level": 0.986,
-   "distPct": 28.93945338041062,
+   "distPct": 28.92596563717671,
    "buyable": false,
    "fail": "regime"
   },
   {
    "sym": "ADA",
-   "live": 0.127981,
+   "live": 0.128048,
    "level": 0.15368,
-   "distPct": 20.08032442315657,
+   "distPct": 20.01749343996002,
    "buyable": false,
    "fail": "regime"
   },
   {
    "sym": "SOL",
-   "live": 55.55,
+   "live": 55.56,
    "level": 74.17,
-   "distPct": 33.519351935193534,
+   "distPct": 33.49532037437004,
    "buyable": false,
    "fail": "regime"
   },
   {
    "sym": "DOGE",
-   "live": 0.045779,
+   "live": 0.045797,
    "level": 0.06076,
-   "distPct": 32.724611721531716,
+   "distPct": 32.67244579339259,
    "buyable": false,
    "fail": "regime"
   },
   {
    "sym": "LINK",
-   "live": 7.52407,
+   "live": 7.52687,
    "level": 9.708,
-   "distPct": 29.025912837068233,
+   "distPct": 28.97791512275356,
    "buyable": false,
    "fail": "regime"
   },
