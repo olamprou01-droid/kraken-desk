@@ -1,6 +1,6 @@
 {
- "ran": "2026-12-24T21:24:23.119Z",
- "ms": 902,
+ "ran": "2026-12-24T21:24:42.086Z",
+ "ms": 1136,
  "liveSrc": "kraken",
  "topic": "ownbook-356ba5c8fc6a5b7454",
  "sigRequired": false,
@@ -30,7 +30,7 @@
     "hull": 41312.12072586408,
     "sma": 68580.09619999999,
     "next": 68606.61562814069,
-    "live": 48436.7,
+    "live": 48443.3,
     "held": false,
     "notional": null,
     "stop": null,
@@ -45,7 +45,7 @@
     "hull": 1352.1981461124856,
     "sma": 2036.3462499999996,
     "next": 2038.0879396984922,
-    "live": 1544.27,
+    "live": 1544.93,
     "held": false,
     "notional": null,
     "stop": null,
@@ -65,17 +65,17 @@
  "coins": [
   {
    "sym": "BTC",
-   "live": 48436.7,
+   "live": 48443.3,
    "level": 59565.32,
-   "distPct": 22.975594951761778,
+   "distPct": 22.958840541416457,
    "buyable": false,
    "fail": "regime"
   },
   {
    "sym": "ETH",
-   "live": 1544.27,
+   "live": 1544.93,
    "level": 1668.96,
-   "distPct": 8.074365234058822,
+   "distPct": 8.028195452221132,
    "buyable": false,
    "fail": "regime"
   },
@@ -97,9 +97,9 @@
   },
   {
    "sym": "SOL",
-   "live": 60.15,
+   "live": 60.14,
    "level": 71.45,
-   "distPct": 18.786367414796356,
+   "distPct": 18.806119055537085,
    "buyable": false,
    "fail": "regime"
   },
