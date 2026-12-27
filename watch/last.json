@@ -1,6 +1,6 @@
 {
- "ran": "2026-12-27T01:14:46.501Z",
- "ms": 455,
+ "ran": "2026-12-27T01:44:52.006Z",
+ "ms": 361,
  "liveSrc": "kraken",
  "topic": "ownbook-356ba5c8fc6a5b7454",
  "sigRequired": false,
@@ -30,7 +30,7 @@
     "hull": 41729.45024134199,
     "sma": 68381.63109999997,
     "next": 68416.46613065324,
-    "live": 49170.1,
+    "live": 49254.5,
     "held": false,
     "notional": null,
     "stop": null,
@@ -45,7 +45,7 @@
     "hull": 1389.8867127568196,
     "sma": 2034.8866499999997,
     "next": 2036.9713567839196,
-    "live": 1575.93,
+    "live": 1579.26,
     "held": false,
     "notional": null,
     "stop": null,
@@ -65,97 +65,97 @@
  "coins": [
   {
    "sym": "BTC",
-   "live": 49170.1,
+   "live": 49254.5,
    "level": 51134.41,
-   "distPct": 3.9949278118206033,
+   "distPct": 3.816727405617759,
    "buyable": false,
    "fail": "regime"
   },
   {
    "sym": "ETH",
-   "live": 1575.93,
+   "live": 1579.26,
    "level": 1624.4,
-   "distPct": 3.075644222776397,
+   "distPct": 2.858300723123497,
    "buyable": false,
    "fail": "regime"
   },
   {
    "sym": "XRP",
-   "live": 0.79952,
+   "live": 0.80147,
    "level": 0.8341,
-   "distPct": 4.325095057034223,
+   "distPct": 4.071269043133241,
    "buyable": false,
    "fail": "regime"
   },
   {
    "sym": "ADA",
-   "live": 0.125907,
+   "live": 0.126293,
    "level": 0.13608,
-   "distPct": 8.079773165908177,
+   "distPct": 7.749439794762991,
    "buyable": false,
    "fail": "regime"
   },
   {
    "sym": "SOL",
-   "live": 59.65,
+   "live": 59.8,
    "level": 63.25,
-   "distPct": 6.035205364626983,
+   "distPct": 5.769230769230771,
    "buyable": false,
    "fail": "regime"
   },
   {
    "sym": "DOGE",
-   "live": 0.0484988,
+   "live": 0.0486202,
    "level": 0.05253,
-   "distPct": 8.311958234018157,
+   "distPct": 8.041513609569684,
    "buyable": false,
    "fail": "regime"
   },
   {
    "sym": "LINK",
-   "live": 7.76911,
+   "live": 7.78629,
    "level": 8.109,
-   "distPct": 4.374889787890757,
+   "distPct": 4.144592610858311,
    "buyable": false,
    "fail": "regime"
   },
   {
    "sym": "LTC",
-   "live": 42.05,
+   "live": 42.03,
    "level": 44.387,
-   "distPct": 5.557669441141511,
+   "distPct": 5.607899119676429,
    "buyable": false,
    "fail": "regime"
   },
   {
    "sym": "AVAX",
-   "live": 5.706,
+   "live": 5.736,
    "level": 6.212,
-   "distPct": 8.867858394672258,
+   "distPct": 8.298465829846592,
    "buyable": false,
    "fail": "regime"
   },
   {
    "sym": "DOT",
-   "live": 0.5349,
+   "live": 0.5371,
    "level": 0.6044,
-   "distPct": 12.993082819218538,
+   "distPct": 12.530255073543106,
    "buyable": false,
    "fail": "regime"
   },
   {
    "sym": "ATOM",
-   "live": 0.9349,
+   "live": 0.9347,
    "level": 1.1014,
-   "distPct": 17.809391378757077,
+   "distPct": 17.834599336685564,
    "buyable": false,
    "fail": "regime"
   },
   {
    "sym": "UNI",
-   "live": 4.4786,
+   "live": 4.492,
    "level": 4.6142,
-   "distPct": 3.0277318804983633,
+   "distPct": 2.7203918076580624,
    "buyable": false,
    "fail": "regime"
   }
