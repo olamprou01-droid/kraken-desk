@@ -1,6 +1,6 @@
 {
- "ran": "2027-01-01T04:02:40.977Z",
- "ms": 631,
+ "ran": "2027-01-01T04:03:00.450Z",
+ "ms": 641,
  "liveSrc": "kraken",
  "topic": "ownbook-356ba5c8fc6a5b7454",
  "sigRequired": false,
@@ -30,7 +30,7 @@
     "hull": 43793.82468577784,
     "sma": 68015.72969999997,
     "next": 68024.46804020097,
-    "live": 49161.3,
+    "live": 49161.2,
     "held": false,
     "notional": null,
     "stop": null,
@@ -45,7 +45,7 @@
     "hull": 1466.8138142736893,
     "sma": 2032.4655999999998,
     "next": 2033.6588442211053,
-    "live": 1591.08,
+    "live": 1591.45,
     "held": false,
     "notional": null,
     "stop": null,
@@ -65,25 +65,25 @@
  "coins": [
   {
    "sym": "BTC",
-   "live": 49161.3,
+   "live": 49161.2,
    "level": 50681.33,
-   "distPct": 3.091923932035967,
+   "distPct": 3.092133633841332,
    "buyable": false,
    "fail": "regime"
   },
   {
    "sym": "ETH",
-   "live": 1591.08,
+   "live": 1591.45,
    "level": 1624.4,
-   "distPct": 2.094175025768674,
+   "distPct": 2.0704389079141627,
    "buyable": false,
    "fail": "regime"
   },
   {
    "sym": "XRP",
-   "live": 0.74038,
+   "live": 0.74073,
    "level": 0.8323,
-   "distPct": 12.415246224911524,
+   "distPct": 12.362129250874144,
    "buyable": false,
    "fail": "regime"
   },
@@ -97,9 +97,9 @@
   },
   {
    "sym": "SOL",
-   "live": 60,
+   "live": 60.03,
    "level": 62.65,
-   "distPct": 4.416666666666669,
+   "distPct": 4.364484424454429,
    "buyable": false,
    "fail": "regime"
   },
@@ -137,17 +137,17 @@
   },
   {
    "sym": "DOT",
-   "live": 0.5241,
+   "live": 0.5243,
    "level": 0.6044,
-   "distPct": 15.321503529860724,
+   "distPct": 15.277512874308607,
    "buyable": false,
    "fail": "regime"
   },
   {
    "sym": "ATOM",
-   "live": 0.954,
+   "live": 0.9545,
    "level": 1.0371,
-   "distPct": 8.710691823899364,
+   "distPct": 8.653745416448388,
    "buyable": false,
    "fail": "regime"
   },
